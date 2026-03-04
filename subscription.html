@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milk Subscription - Destiny milk</title>
+    <meta name="description" content="Subscribe to Destiny milk's fresh, organic milk delivery service. Choose from daily, weekly, or monthly delivery options.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/subscription.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Flatpickr for date picker -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo">
+                    <a href="index.html">
+                        <h1>Destiny <span>milk</span></h1>
+                    </a>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="product.html">Products</a></li>
+                        <li><a href="about.html">Our Farm</a></li>
+                        <li><a href="subscription.html" class="active">Subscription</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="lang-toggle" id="langToggle">
+                        <span class="lang-en">EN</span>/<span class="lang-mr">मराठी</span>
+                    </button>
+                    <button class="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                    <button class="mobile-menu-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Milk Subscription</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Subscription</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Subscription Intro -->
+    <section class="subscription-intro">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Freshness Delivered</span>
+                <h2 class="section-title">Never Run Out of Fresh Milk</h2>
+                <div class="divider"></div>
+                <p class="section-description">Enjoy the convenience of fresh, organic milk delivered to your doorstep on your schedule. Choose from our flexible subscription plans below.</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Free Delivery</h3>
+                    <p>Free home delivery on all subscription orders above ₹500</p>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Flexible Schedule</h3>
+                    <p>Choose delivery frequency that suits your needs</p>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-pause"></i>
+                    </div>
+                    <h3>Pause Anytime</h3>
+                    <p>Pause or cancel your subscription anytime</p>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Member Benefits</h3>
+                    <p>Exclusive offers and discounts for subscribers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription Plans -->
+    <section class="subscription-plans">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Plans</span>
+                <h2 class="section-title">Choose Your Subscription</h2>
+                <div class="divider"></div>
+                <div class="billing-toggle">
+                    <span>Billed Monthly</span>
+                    <label class="switch">
+                        <input type="checkbox" id="billingToggle">
+                        <span class="slider round"></span>
+                    </label>
+                    <span>Billed Yearly <span class="save-badge">Save 15%</span></span>
+                </div>
+            </div>
+            
+            <div class="plans-grid">
+                <!-- Basic Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>Basic</h3>
+                        <div class="price">
+                            <span class="currency">₹</span>
+                            <span class="amount">599</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p class="yearly-price">₹5,990 <span>/year</span></p>
+                        <p class="plan-description">Perfect for small families</p>
+                    </div>
+                    <div class="plan-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 1L Milk Daily</li>
+                            <li><i class="fas fa-check"></i> 6 Days a Week</li>
+                            <li><i class="fas fa-check"></i> Morning Delivery</li>
+                            <li><i class="fas fa-check"></i> Free Delivery</li>
+                            <li class="not-available"><i class="fas fa-times"></i> Premium Products</li>
+                            <li class="not-available"><i class="fas fa-times"></i> Custom Schedule</li>
+                        </ul>
+                    </div>
+                    <div class="plan-footer">
+                        <a href="#subscription-form" class="btn btn-outline">Choose Plan</a>
+                    </div>
+                </div>
+                
+                <!-- Standard Plan (Featured) -->
+                <div class="plan-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="plan-header">
+                        <h3>Standard</h3>
+                        <div class="price">
+                            <span class="currency">₹</span>
+                            <span class="amount">999</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p class="yearly-price">₹9,990 <span>/year</span></p>
+                        <p class="plan-description">Ideal for medium families</p>
+                    </div>
+                    <div class="plan-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 2L Milk Daily</li>
+                            <li><i class="fas fa-check"></i> 6 Days a Week</li>
+                            <li><i class="fas fa-check"></i> Morning & Evening Delivery</li>
+                            <li><i class="fas fa-check"></i> Free Delivery</li>
+                            <li><i class="fas fa-check"></i> 2 Premium Products/Month</li>
+                            <li class="not-available"><i class="fas fa-times"></i> Custom Schedule</li>
+                        </ul>
+                    </div>
+                    <div class="plan-footer">
+                        <a href="#subscription-form" class="btn btn-primary">Choose Plan</a>
+                    </div>
+                </div>
+                
+                <!-- Premium Plan -->
+                <div class="plan-card">
+                    <div class="plan-header">
+                        <h3>Premium</h3>
+                        <div class="price">
+                            <span class="currency">₹</span>
+                            <span class="amount">1,499</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p class="yearly-price">₹14,990 <span>/year</span></p>
+                        <p class="plan-description">For large families & businesses</p>
+                    </div>
+                    <div class="plan-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 3L Milk Daily</li>
+                            <li><i class="fas fa-check"></i> 7 Days a Week</li>
+                            <li><i class="fas fa-check"></i> Flexible Delivery Times</li>
+                            <li><i class="fas fa-check"></i> Free Priority Delivery</li>
+                            <li><i class="fas fa-check"></i> 5 Premium Products/Week</li>
+                            <li><i class="fas fa-check"></i> Custom Schedule</li>
+                        </ul>
+                    </div>
+                    <div class="plan-footer">
+                        <a href="#subscription-form" class="btn btn-outline">Choose Plan</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="custom-plan">
+                <div class="custom-plan-content">
+                    <div class="custom-plan-text">
+                        <h3>Need a Custom Plan?</h3>
+                        <p>Contact us for personalized subscription options tailored to your specific needs.</p>
+                    </div>
+                    <a href="contact.html" class="btn btn-outline">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Simple Steps</span>
+                <h2 class="section-title">How It Works</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Choose Your Plan</h3>
+                        <p>Select from our flexible subscription plans that suit your family's needs.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Customize Your Order</h3>
+                        <p>Select your preferred products, quantities, and delivery schedule.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Schedule Delivery</h3>
+                        <p>Choose your preferred delivery days and time slots.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Enjoy Freshness</h3>
+                        <p>Receive fresh, organic milk and dairy products at your doorstep.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription Form -->
+    <section class="subscription-form-section" id="subscription-form">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Start Your Subscription</h2>
+                    <p>Fill out the form below to get started with your milk subscription.</p>
+                </div>
+                
+                <form id="subscriptionForm" class="subscription-form">
+                    <div class="form-group">
+                        <label for="fullName">Full Name <span class="required">*</span></label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number <span class="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="address">Delivery Address <span class="required">*</span></label>
+                        <textarea id="address" name="address" rows="3" required></textarea>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="plan">Select Plan <span class="required">*</span></label>
+                            <select id="plan" name="plan" required>
+                                <option value="">Choose a plan</option>
+                                <option value="basic">Basic - ₹599/month</option>
+                                <option value="standard" selected>Standard - ₹999/month</option>
+                                <option value="premium">Premium - ₹1,499/month</option>
+                                <option value="custom">Custom Plan</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="frequency">Delivery Frequency <span class="required">*</span></label>
+                            <select id="frequency" name="frequency" required>
+                                <option value="daily">Daily</option>
+                                <option value="weekdays" selected>Weekdays (Mon-Fri)</option>
+                                <option value="alternate">Alternate Days</option>
+                                <option value="weekends">Weekends Only</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="startDate">Start Date <span class="required">*</span></label>
+                            <input type="text" id="startDate" name="startDate" class="date-picker" placeholder="Select date" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="deliveryTime">Preferred Time <span class="required">*</span></label>
+                            <select id="deliveryTime" name="deliveryTime" required>
+                                <option value="morning">Morning (6 AM - 9 AM)</option>
+                                <option value="afternoon" selected>Afternoon (4 PM - 7 PM)</option>
+                                <option value="evening">Evening (7 PM - 9 PM)</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Additional Products (Optional)</label>
+                        <div class="product-selection">
+                            <div class="product-checkbox">
+                                <input type="checkbox" id="curd" name="additionalProducts[]" value="curd">
+                                <label for="curd">Curd (500g) - ₹40</label>
+                            </div>
+                            <div class="product-checkbox">
+                                <input type="checkbox" id="paneer" name="additionalProducts[]" value="paneer">
+                                <label for="paneer">Paneer (200g) - ₹80</label>
+                            </div>
+                            <div class="product-checkbox">
+                                <input type="checkbox" id="ghee" name="additionalProducts[]" value="ghee">
+                                <label for="ghee">Desi Ghee (500ml) - ₹450</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="instructions">Special Instructions</label>
+                        <textarea id="instructions" name="instructions" rows="2" placeholder="Any special delivery instructions or notes"></textarea>
+                    </div>
+                    
+                    <div class="form-group terms-checkbox">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agree to the <a href="terms.html" target="_blank">Terms & Conditions</a> and <a href="privacy.html" target="_blank">Privacy Policy</a> <span class="required">*</span></label>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-lg">Subscribe Now</button>
+                        <p class="form-note">* Required fields</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Have Questions?</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How does the subscription work?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our subscription service allows you to receive fresh milk and dairy products at your doorstep on a regular schedule. You can choose your preferred plan, delivery frequency, and customize your order as needed. You can pause, skip, or cancel your subscription anytime.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I change my delivery schedule?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, you can easily change your delivery schedule by logging into your account or contacting our customer support team. We require at least 24 hours' notice for any changes to your next scheduled delivery.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What if I'm not home during delivery?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our delivery personnel will leave your order in a cool, shaded spot at your doorstep. We use insulated packaging to keep your products fresh until you return. If you have specific delivery instructions, you can add them to your account.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How do I pause or cancel my subscription?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can easily pause or cancel your subscription at any time by logging into your account on our website or mobile app. There are no cancellation fees, and you can restart your subscription whenever you're ready.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What payment methods do you accept?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We accept all major credit/debit cards, UPI, net banking, and popular digital wallets. You can also opt for cash on delivery (COD) for your first order.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you offer a trial period?</h3>
+                        <span class="toggle-icon"><i class="fas fa-plus"></i></span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we offer a 7-day trial period for new customers. You'll receive your first week of deliveries at 50% off. If you're not completely satisfied, you can cancel anytime during the trial period with no obligation.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-cta">
+                <p>Still have questions? <a href="contact.html">Contact our support team</a> for assistance.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonial Section -->
+    <section class="testimonial-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Happy Customers</span>
+                <h2 class="section-title">What Our Subscribers Say</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"Renuka Milk has been a game-changer for our family. The milk is fresh, creamy, and tastes just like it's straight from the farm. The subscription service is so convenient!"</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/testimonials/customer1.jpg" alt="Priya Sharma">
+                        <div class="author-info">
+                            <h4>Priya Sharma</h4>
+                            <span>Subscriber since 2022</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"I love the flexibility of the subscription. Being able to pause when we're away and customize our order each week makes it perfect for our family's needs."</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/testimonials/customer2.jpg" alt="Rahul Patel">
+                        <div class="author-info">
+                            <h4>Rahul Patel</h4>
+                            <span>Subscriber since 2021</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"The quality of milk is exceptional, and the customer service is outstanding. They've never missed a delivery, and the milk always arrives fresh and cold."</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/testimonials/customer3.jpg" alt="Anjali Desai">
+                        <div class="author-info">
+                            <h4>Anjali Desai</h4>
+                            <span>Subscriber since 2023</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Experience Freshness at Your Doorstep?</h2>
+                <p>Join thousands of happy customers who trust Destiny milk for their daily dairy needs</p>
+                <div class="cta-buttons">
+                    <a href="#subscription-form" class="btn btn-primary btn-lg">Start Your Subscription</a>
+                    <a href="contact.html" class="btn btn-outline btn-lg">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-about">
+                        <h3>Destiny milk</h3>
+                        <p>Delivering farm-fresh, pure milk to your doorstep in Pimpri-Chinchwad since 2010.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="shop.html">Our Products</a></li>
+                            <li><a href="subscription.html">Subscription Plans</a></li>
+                            <li><a href="#">Delivery Areas</a></li>
+                            <li><a href="#">FAQ</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-contact">
+                        <h4>Contact Us</h4>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Dairy Farm Road, Pimpri, Pune - 411018</li>
+                            <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                            <li><i class="fas fa-envelope"></i> info@renukamilk.com</li>
+                            <li><i class="fas fa-clock"></i> Delivery: 5:00 AM - 9:00 AM</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-newsletter">
+                        <h4>Newsletter</h4>
+                        <p>Subscribe to get updates on offers and new products</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email address">
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Destiny milk. All Rights Reserved.</p>
+                    <div class="footer-legal">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Refund Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- WhatsApp Float Button -->
+        <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="js/main.js"></script>
+    <script src="js/subscription.js"></script>
+</body>
+</html>
